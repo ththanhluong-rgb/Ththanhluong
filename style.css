@@ -1,0 +1,422 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f7fa;
+  color: #333;
+}
+
+header {
+  background: #004aad;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+}
+
+header .logo img {
+  width: 50px;
+  margin-right: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 40px;
+}
+
+.member-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.member-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  width: 200px;
+  text-align: center;
+  padding: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.member-card img {
+  width: 120px;      /* chiều rộng ảnh */
+  height: 120px;     /* chiều cao ảnh */
+  object-fit: cover; /* giúp ảnh không bị méo */
+  border-radius: 50%; /* bo tròn nếu muốn kiểu avatar */
+}
+
+.member-card:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.big-text {
+  font-size: 30px;
+  font-weight: bold;
+  color: #222;
+}
+
+/* ===== Header tổng ===== */
+header {
+  background: linear-gradient(90deg, #004aad, #0078ff);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 60px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition: background 0.4s ease;
+}
+
+header:hover {
+  background: linear-gradient(90deg, #0057c2, #0090ff);
+}
+
+/* ===== Logo và tên nhóm ===== */
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+header .logo img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  transition: transform 0.4s ease;
+}
+
+header .logo img:hover {
+  transform: rotate(10deg) scale(1.1);
+}
+
+header .logo h1 {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+/* ===== Menu ===== */
+.navbar {
+  display: flex;
+  gap: 25px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navbar a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: white;
+  transition: width 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #ffea00;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+}
+
+/* ===== Hiệu ứng thu nhỏ khi cuộn ===== */
+header.scrolled {
+  padding: 8px 50px;
+  background: #003f91;
+  transition: all 0.3s ease;
+}
+/* ======= Phần giới thiệu nhóm ======= */
+#about {
+  background-color: #f7f9fc;
+  padding: 50px 100px;
+  line-height: 1.8;
+  font-family: 'Segoe UI', sans-serif;
+  color: #222;
+}
+
+/* Tiêu đề lớn */
+#about h2 {
+  font-size: 28px;
+  color: #004aad;
+  text-transform: uppercase;
+  border-left: 6px solid #004aad;
+  padding-left: 10px;
+  margin-bottom: 20px;
+  font-weight: 800;
+}
+
+/* Tiêu đề phụ */
+#about h3 {
+  color: #0057c2;
+  margin-top: 25px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* Đoạn văn */
+#about p {
+  font-size: 17px;
+  margin: 10px 0;
+  text-align: justify;
+  color: #333;
+}
+
+/* Làm nổi bật các từ khóa */
+#about strong {
+  color: #004aad;
+}
+
+/* Hiệu ứng xuất hiện mượt */
+#about {
+  animation: fadeInUp 0.8s ease;
+}
+
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+header {
+  transition: background-color 0.4s, box-shadow 0.4s;
+}
+
+header.scrolled {
+  background-color: #003d99; /* Màu đậm hơn khi cuộn */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+.thankyou {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  color: #0a4fa3;
+  background: linear-gradient(90deg, #e6f0ff, #f8fbff);
+  border-top: 2px solid #bcd3ff;
+  padding: 15px 0;
+  margin-top: 30px;
+  animation: fadeIn 1.5s ease-in-out, glow 2.5s infinite alternate;
+  border-radius: 8px;
+  letter-spacing: 0.5px;
+}
+
+/* Hiệu ứng xuất hiện mượt */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hiệu ứng ánh sáng nhẹ */
+@keyframes glow {
+  from {
+    text-shadow: 0 0 5px #a4c8ff, 0 0 10px #a4c8ff;
+  }
+  to {
+    text-shadow: 0 0 15px #4a90e2, 0 0 30px #4a90e2;
+  }
+}
+#salary {
+  background: #f7fbff;
+  padding: 40px;
+  border-radius: 15px;
+  margin: 40px auto;
+  width: 90%;
+  box-shadow: 0 0 15px rgba(0, 60, 150, 0.1);
+  animation: fadeIn 1s ease;
+}
+
+#salary h2 {
+  color: #0a4fa3;
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+#salary h3 {
+  color: #0a4fa3;
+  margin-top: 25px;
+}
+
+#salary p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+/* Bảng lương */
+.salary-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.salary-table th {
+  background: #0a4fa3;
+  color: #fff;
+  padding: 12px;
+  text-align: center;
+}
+
+.salary-table td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.salary-table tr:nth-child(even) {
+  background-color: #f2f7ff;
+}
+
+.salary-table tr:hover {
+  background-color: #e6f0ff;
+  transition: 0.3s;
+}
+/* ============================= */
+/* PHẦN III - KẾT QUẢ THỰC HIỆN */
+/* ============================= */
+
+#ketqua {
+  background: #ffffff;
+  padding: 40px 50px;
+  margin: 50px auto;
+  border-radius: 15px;
+  max-width: 1100px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#ketqua h2 {
+  text-align: center;
+  color: #0078d7;
+  font-size: 28px;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+  border-bottom: 4px solid #0078d7;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+#ketqua h3 {
+  color: #005b96;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+#ketqua h4 {
+  margin-top: 20px;
+  color: #0078d7;
+  font-size: 18px;
+}
+
+#ketqua p {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+#ketqua ul, #ketqua ol {
+  margin: 10px 0 15px 40px;
+}
+
+#ketqua li {
+  margin-bottom: 8px;
+  color: #444;
+  line-height: 1.6;
+}
+
+#ketqua code {
+  background: #f4f4f4;
+  color: #c7254e;
+  font-family: Consolas, monospace;
+  padding: 2px 5px;
+  border-radius: 5px;
+}
+
+#ketqua b {
+  color: #005b96;
+}
+
+#ketqua i {
+  color: #666;
+}
+
+#ketqua img {
+  display: block;
+  margin: 15px auto;
+  max-width: 80%;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Gạch đầu dòng và số */
+#ketqua ul li::marker {
+  color: #0078d7;
+}
+#ketqua ol li::marker {
+  color: #0078d7;
+  font-weight: bold;
+}
+
+/* Tạo khối nổi bật cho các phần nhỏ */
+#ketqua li ul {
+  background: #f9fcff;
+  border-left: 4px solid #0078d7;
+  padding: 10px 15px;
+  margin-top: 8px;
+  border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #ketqua {
+    padding: 25px;
+  }
+  #ketqua h2 {
+    font-size: 24px;
+  }
+}
